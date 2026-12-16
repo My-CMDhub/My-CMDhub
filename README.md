@@ -39,7 +39,7 @@ The full cases, with interactive demos running the real rules, are at **[dhruvpa
 <!--signal:start-->
 | | repo | latest change |
 |:--|:--|:--|
-| `yesterday` | [ring-me](https://github.com/My-CMDhub/ring-me) | fix: Dave says only the part of his mobile they ask for, and answers a part read back with a yes or just that part (call 38) |
+| `2 days ago` | [ring-me](https://github.com/My-CMDhub/ring-me) | fix: Dave says only the part of his mobile they ask for, and answers a part read back with a yes or just that part (call 38) |
 | `Nov 2026` | [Agent-OS](https://github.com/My-CMDhub/Agent-OS) | fix(voice): a page that goes on below the screen is read, not summarised from the picture |
 | `Nov 2026` | [dhruvpatel.net](https://github.com/My-CMDhub/dhruvpatel.net) | feat: add new blog post and fixed double tap to back page issue |
 | `Oct 2026` | [cachewatch](https://github.com/My-CMDhub/cachewatch) | feat: background check for developer tools left running (1.1.0) |
