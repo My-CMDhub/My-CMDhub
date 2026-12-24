@@ -39,7 +39,7 @@ The full cases, with interactive demos running the real rules, are at **[dhruvpa
 <!--signal:start-->
 | | repo | latest change |
 |:--|:--|:--|
-| `3 days ago` | [ring-me](https://github.com/My-CMDhub/ring-me) | docs: README describes the placeholder design as the code does it, and the bench with its judge check (calibration result committed) |
+| `4 days ago` | [ring-me](https://github.com/My-CMDhub/ring-me) | docs: README describes the placeholder design as the code does it, and the bench with its judge check (calibration result committed) |
 | `Nov 2026` | [Agent-OS](https://github.com/My-CMDhub/Agent-OS) | fix(voice): a page that goes on below the screen is read, not summarised from the picture |
 | `Nov 2026` | [dhruvpatel.net](https://github.com/My-CMDhub/dhruvpatel.net) | feat: add new blog post and fixed double tap to back page issue |
 | `Oct 2026` | [cachewatch](https://github.com/My-CMDhub/cachewatch) | feat: background check for developer tools left running (1.1.0) |
