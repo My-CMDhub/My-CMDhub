@@ -20,7 +20,7 @@ The full cases, with interactive demos running the real rules, are at **[dhruvpa
 
 <!--cards:start-->
 <p>
-<a href="https://github.com/My-CMDhub/Ovela-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-dark.svg"><img alt="Ovela: The first reply of a call, 3.7 s to 0.9 s. Not yet: under a second from the caller’s last word · 1.5–1.7 s." src="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-light.svg" width="49%"></picture></a>
+<a href="https://github.com/My-CMDhub/Ovela-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-dark.svg"><img alt="Ovela: The first reply of a call, 3.7 s to 0.9 s. Not yet: under a second from the caller&#x27;s last word · 1.5–1.7 s." src="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-light.svg" width="49%"></picture></a>
 <a href="https://github.com/My-CMDhub/Agent-OS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/agent-os-dark.svg"><img alt="Agent-OS: How long a command waited behind a slow one, 2,864 ms to 5 ms. Not yet: memory across sessions · apps without a readable structure." src="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/agent-os-light.svg" width="49%"></picture></a>
 </p>
 <p>
