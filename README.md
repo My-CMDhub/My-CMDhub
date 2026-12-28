@@ -20,7 +20,7 @@ The full cases, with interactive demos running the real rules, are at **[dhruvpa
 
 <!--cards:start-->
 <p>
-<a href="https://github.com/My-CMDhub/Ovela-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-dark.svg"><img alt="Ovela: The first reply of a call, 3.7 s to 0.9 s. Not yet: under a second from the caller&#x27;s last word · 1.5–1.7 s." src="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-light.svg" width="49%"></picture></a>
+<a href="https://github.com/My-CMDhub/Ovela-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-dark.svg"><img alt="Ovela: The first reply of a call, 3.7 s to 0.9 s. Not yet: under a second from the caller’s last word · 1.5–1.7 s." src="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/ovela-light.svg" width="49%"></picture></a>
 <a href="https://github.com/My-CMDhub/Agent-OS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/agent-os-dark.svg"><img alt="Agent-OS: How long a command waited behind a slow one, 2,864 ms to 5 ms. Not yet: memory across sessions · apps without a readable structure." src="https://raw.githubusercontent.com/My-CMDhub/My-CMDhub/main/assets/agent-os-light.svg" width="49%"></picture></a>
 </p>
 <p>
@@ -39,7 +39,7 @@ The full cases, with interactive demos running the real rules, are at **[dhruvpa
 <!--signal:start-->
 | | repo | latest change |
 |:--|:--|:--|
-| `yesterday` | [ring-me](https://github.com/My-CMDhub/ring-me) | fix: talking over a reply that hasn't begun stops it cleanly instead of reading as a dead model; a wrong part of his mobile is never called right; last digits asked at time-up are answered (call 71) |
+| `2 days ago` | [ring-me](https://github.com/My-CMDhub/ring-me) | fix: talking over a reply that hasn't begun stops it cleanly instead of reading as a dead model; a wrong part of his mobile is never called right; last digits asked at time-up are answered (call 71) |
 | `Nov 2026` | [Agent-OS](https://github.com/My-CMDhub/Agent-OS) | fix(voice): a page that goes on below the screen is read, not summarised from the picture |
 | `Nov 2026` | [dhruvpatel.net](https://github.com/My-CMDhub/dhruvpatel.net) | feat: add new blog post and fixed double tap to back page issue |
 | `Oct 2026` | [cachewatch](https://github.com/My-CMDhub/cachewatch) | feat: background check for developer tools left running (1.1.0) |
